@@ -2,7 +2,7 @@ import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/fireba
 import { getAuth, signInWithPopup, GoogleAuthProvider } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyA6kWLnI_yjHyF-8QRcYVnLb6t5qWJ1TBk",
+  apiKey: "AIzaSyBTr2YvACx4L-4Fqka1WK2qsHvq4b5oItQ",
   authDomain: "oxy-beaumonde.firebaseapp.com",
   projectId: "oxy-beaumonde",
   storageBucket: "oxy-beaumonde.firebasestorage.app",
